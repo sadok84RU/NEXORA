@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>NEXORA — sadok_84</title>
+  <defs>
+    <linearGradient id="arc" gradientUnits="userSpaceOnUse" x1="120" y1="640" x2="886" y2="340">
+      <stop stop-color="#8B5CFF"/><stop offset=".48" stop-color="#596EFF"/><stop offset="1" stop-color="#00D9FF"/>
+    </linearGradient>
+    <linearGradient id="edge" gradientUnits="userSpaceOnUse" x1="278" y1="312" x2="720" y2="674">
+      <stop stop-color="#C9ACFF"/><stop offset=".55" stop-color="#859AFF"/><stop offset="1" stop-color="#42EAFF"/>
+    </linearGradient>
+    <filter id="aura" x="-35%" y="-50%" width="170%" height="200%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+    <g id="mark">
+      <polygon fill="url(#arc)" points="54,264 413,264 565,496 494,496 697,773 559,773 356,470 270,735 105,828 247,386 138,386"/>
+      <polygon fill="url(#arc)" points="603,264 974,196 833,368 756,382 664,678 560,534 641,393 579,400 696,306 566,332"/>
+      <polygon fill="url(#arc)" points="52,417 204,417 173,513 118,513"/>
+      <polygon fill="url(#arc)" points="787,410 898,389 793,507 756,514"/>
+      <polygon fill="url(#edge)" points="54,264 413,264 565,496 474,425 375,303 81,303"/>
+      <polygon fill="url(#edge)" points="356,470 270,735 105,828 226,702"/>
+      <polygon fill="url(#edge)" points="494,496 697,773 615,730"/>
+      <polygon fill="url(#edge)" points="603,264 974,196 826,270 566,332"/>
+      <polygon fill="url(#edge)" points="756,382 664,678 647,564"/>
+    </g>
+  </defs>
+  <rect width="1024" height="1024" rx="208" fill="#0B0D12"/>
+  <use href="#mark" opacity=".42" filter="url(#aura)"/>
+  <use href="#mark"/>
+</svg>

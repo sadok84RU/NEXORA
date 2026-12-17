@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Конфиденциальность · NEXORA</title>
+<meta name="description" content="Как NEXORA обрабатывает нажатия, где хранятся профили и как удалить свои данные.">
+<link rel="icon" href="assets/logo.svg"><link rel="stylesheet" href="css/site.css">
+<style>main.wrap{max-width:820px;overflow-wrap:anywhere}h2{font-size:clamp(23px,6.6vw,42px)}h3{margin:38px 0 0}article[lang=en],html[lang=en] article[lang=ru]{display:none}html[lang=en] article[lang=en]{display:block}</style>
+</head><body>
+<header><div class="wrap bar"><a class="brand" href="index.html"><img src="assets/mark.png" alt="">NEXORA</a><a href="index.html#privacy" class="textLink">← NEXORA</a></div></header>
+<main class="wrap block">
+ <article lang="ru">
+  <div class="eyebrow">ДАННЫЕ</div><h2>Конфиденциальность и безопасность</h2>
+  <h3>Что видно в эфире?</h3>
+  <p>NEXORA получает события клавиатуры и мыши через Windows Raw Input, в том числе когда активно другое окно. Для подсветки и подсчёта CPS/KPS временно используются состояния кнопок и интервалы. Журнал нажатий и набираемый текст не сохраняются. Перед вводом пароля скрой ввод через Ctrl+Alt+H, проверь изображение в OBS или закрой приложение.</p>
+  <h3>Что остаётся на компьютере?</h3>
+  <p>В Portable настройки, профили, названия приложений, назначения клавиш, рекорды тренировок и сведения о последней проверке обновлений находятся в <code>Profiles/NEXORA.json</code>. В обычной сборке папка данных — <code>%LOCALAPPDATA%\NEXORA</code>. Здесь же могут храниться копии настроек.</p>
+  <p>Мониторинг использует показатели Windows, сведения об окнах и названия программ. При включённой истории в <code>Sessions.json</code> сохраняются сводки: приложение, длительность, суммарные клики и показатели сессии. Выключение истории оставляет прежний файл на диске.</p>
+  <h3>Когда нужен интернет?</h3>
+  <p>Оверлей работает офлайн. Для работы без запросов оставь «Проверять при запуске» выключенным и не запускай ручную проверку. В настроенной версии проверка запрашивает описание выпуска у GitHub Pages. Установка подписанного пакета после согласия загружает архив с GitHub Releases. GitHub видит сетевые данные запроса, включая IP-адрес. Ввод, профили и статистика не отправляются.</p>
+  <p>Браузер загружает статические файлы сайта. Демо реагирует внутри активной области и сбрасывает состояние при потере фокуса. Нажатия не сохраняются и не отправляются. Рекламы и аналитики нет. При переходе на другие сайты действуют их собственные правила. Обращения на GitHub публичны: убери личные данные со снимков.</p>
+  <p>Страница поддержки на Boosty открывается только при переходе по ссылке. NEXORA не получает платёжные данные.</p>
+  <h3>Как удалить данные?</h3>
+  <p>Отключи автозапуск, закрой NEXORA через трей и удали папку данных. Для полного удаления Portable удали папку приложения. Проверь отдельные экспорты, папки старых выпусков и резервные копии <code>Backup-*</code>.</p>
+ </article>
+ <article lang="en">
+  <div class="eyebrow">DATA</div><h2>Privacy and security</h2>
+  <h3>What can viewers see?</h3>
+  <p>NEXORA uses Windows Raw Input to display keyboard and mouse events while other windows are active. Button states and short timing intervals stay in memory for visualization and CPS/KPS. There is no keystroke or typed text log. Hide input with Ctrl+Alt+H and check OBS before typing passwords, or close NEXORA.</p>
+  <h3>What stays on my PC?</h3>
+  <p>Portable stores settings, profiles, app names, key assignments, training records and update preferences in <code>Profiles/NEXORA.json</code>. Other builds typically use <code>%LOCALAPPDATA%\NEXORA</code>. There may also be backup copies.</p>
+  <p>Monitoring uses local Windows counters, window information and app names. Optional session history stores summaries in <code>Sessions.json</code>, including app, duration, total clicks and performance metrics. Disabling history leaves the existing file in place.</p>
+  <h3>When is the internet used?</h3>
+  <p>To stay offline, keep startup checks disabled and skip manual checks. Once configured, checks request release information from GitHub Pages. Installing a signed update downloads a ZIP from GitHub Releases with your consent. GitHub receives ordinary connection information including your IP address. Input, profiles and statistics are never attached.</p>
+  <p>The website loads static files. The demo only responds in its active area and clears held inputs on blur. It never saves or sends your input. There are no ads or analytics. Other websites have their own rules. GitHub issues are public: remove personal information before posting.</p>
+  <p>The Boosty support page only opens when you follow the link. NEXORA does not receive payment details.</p>
+  <h3>How do I delete my data?</h3>
+  <p>Disable startup, exit via the tray and delete the data folder. Delete the Portable folder to uninstall. Check separate exports, previous versions and <code>Backup-*</code> folders too.</p>
+ </article>
+</main>
+<script>
+if(new URLSearchParams(location.search).get('lang')==='en'){
+  document.documentElement.lang='en';document.title='Privacy · NEXORA';
+  document.querySelector('.brand').href='index.html?lang=en';
+  document.querySelector('.textLink').href='index.html?lang=en#privacy';
+}
+</script>
+</body></html>

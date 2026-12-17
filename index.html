@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="NEXORA by sadok_84 — бесплатный игровой оверлей для клавиатуры и мыши на Windows. Демонстрация, оформление и подключение OBS Studio.">
+  <title>NEXORA — игровой оверлей клавиатуры и мыши</title>
+  <meta property="og:title" content="NEXORA by sadok_84 — Покажи каждое движение.">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="Бесплатный оверлей клавиатуры и мыши для игры, записи видео и OBS Studio. Попробуй его прямо в браузере.">
+  <meta property="og:image" content="https://sadok84ru.github.io/NEXORA/assets/preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/logo.svg">
+  <link rel="stylesheet" href="css/site.css">
+  <script defer src="js/release.js"></script>
+  <script defer src="js/config.js"></script>
+  <script defer src="js/site.js"></script>
+</head>
+<body>
+<svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="downloadIcon" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></symbol>
+  <symbol id="playIcon" viewBox="0 0 24 24"><path d="M6 4.7q0-2 2-1l12 7.3q1.6 1 0 2L8 20.3q-2 1-2-1Z"/></symbol>
+  <symbol id="nextIcon" viewBox="0 0 24 24"><path d="M3 12h17M13 5l7 7-7 7"/></symbol>
+  <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+  <symbol id="heart" viewBox="0 0 24 24"><path d="M12 21C9 18 2 13 2 8a5.5 5.5 0 0 1 10-3 5.5 5.5 0 0 1 10 3c0 5-7 10-10 13Z"/></symbol>
+</svg>
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#home"><img src="assets/mark.png" alt="">NEXORA</a>
+  <nav id="nav">
+    <a href="#home" data-en="Home">Главная</a>
+    <a href="#features" data-en="Features">Возможности</a>
+    <a href="#styles" data-en="Styles">Оформления</a>
+    <a href="#guide" data-en="Guide">Инструкция</a>
+    <a href="#obs">OBS Studio</a>
+    <a href="#updates" data-en="Updates">Обновления</a>
+  </nav>
+  <div class="actions">
+   <button id="lang" aria-label="Switch to English"><svg><use href="#globe"/></svg><span>RU</span></button>
+   <a class="btn small" href="#download"><svg><use href="#downloadIcon"/></svg><span data-en="Download">Скачать</span></a>
+   <button id="menu" aria-label="Меню / Menu" aria-controls="nav" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button>
+  </div>
+ </div>
+</header>
+<main>
+ <section id="home">
+  <div class="sky" aria-hidden="true"><div class="grid"></div><div class="beams"></div></div>
+  <div class="wrap hero">
+   <div class="intro">
+    <div class="signature">NEXORA <span>by sadok_84</span></div>
+    <h1><span data-en="Show every">Покажи каждое</span><br><em data-en="move.">движение.</em></h1>
+    <p data-en="A lightweight gaming overlay for your keyboard and mouse. Customize the look, build your own layouts and show your inputs while playing.">Лёгкий игровой оверлей для клавиатуры и мыши. Настраивай оформление, создавай собственные раскладки и показывай свои нажатия во время игры.</p>
+    <div class="row">
+     <a class="btn primary" href="#download"><svg><use href="#downloadIcon"/></svg><span data-en="Download for free">Скачать бесплатно</span></a>
+     <button id="try" class="btn"><svg><use href="#playIcon"/></svg><span data-en="Try the demo">Попробовать демо</span></button>
+    </div>
+    <div class="meta"><span><svg viewBox="0 0 20 20" fill="currentColor" stroke="none"><path d="M1 3 9 2v7H1zm9-1.2L19 .5V9h-9zM1 10h8v8l-8-1zm9 0h9v9.5l-9-1.3z"/></svg>Windows 10/11 x64</span><span data-en="Free">Бесплатно</span><span data-en="No account">Без регистрации</span><span>Portable</span></div>
+   </div>
+   <div class="console">
+    <div id="demo" tabindex="0" role="group" aria-label="Интерактивная клавиатура и мышь / Interactive keyboard and mouse">
+     <div class="device">
+      <div class="keys">
+       <div data-key="KeyQ">Q</div><div data-key="KeyW" class="preview">W</div><div data-key="KeyE">E</div><div data-key="KeyR">R</div>
+       <div data-key="KeyA" class="preview">A</div><div data-key="KeyS">S</div><div data-key="KeyD">D</div><div data-key="KeyF">F</div>
+       <div data-key="Shift">Shift</div><div data-key="Control">Ctrl</div><div data-key="Space">Space</div>
+      </div>
+      <svg class="mouse" viewBox="0 0 158 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+       <defs>
+        <linearGradient id="body" x2=".95" y2=".38"><stop stop-color="#11131f"/><stop offset=".18" stop-color="#35384a"/><stop offset=".43" stop-color="#232736"/><stop offset=".88" stop-color="#121420"/><stop offset="1" stop-color="#090b14"/></linearGradient>
+        <linearGradient id="shell" x2=".48" y2="1"><stop stop-color="#52566c"/><stop offset=".4" stop-color="#2e3244"/><stop offset="1" stop-color="#191c29"/></linearGradient>
+        <linearGradient id="rim"><stop stop-color="var(--a)"/><stop offset="1" stop-color="var(--b)"/></linearGradient>
+        <linearGradient id="shine" x2=".8" y2=".7"><stop stop-color="#b5bade"/><stop offset=".5" stop-color="#616580"/><stop offset="1" stop-color="#34394b"/></linearGradient>
+        <path id="shape" d="M79 4C24 4 15 39 12 74L4 164Q-2 239 79 242Q160 239 154 164L146 74C143 39 134 4 79 4Z"/>
+        <pattern id="grip" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".7" fill="#000" opacity=".6"/></pattern>
+       </defs>
+       <use href="#shape" transform="translate(0 5)" fill="#05060c" stroke="url(#rim)" stroke-width="2.5"/>
+       <use href="#shape" fill="url(#body)" stroke="url(#shine)" stroke-width="2"/>
+       <path d="M10 109 4 165q-3 57 42 65l-17-66-9-53Zm138 0 6 56q3 57-42 65l17-66 9-53Z" fill="url(#grip)"/>
+       <path d="M12 99Q25 157 27 188T79 236Q129 232 131 188T146 99" stroke="#0a0c15" stroke-width="3"/>
+       <path class="lit" d="M14 105Q27 169 30 193Q36 232 79 233Q122 232 128 193Q131 169 144 105" stroke="url(#rim)" stroke-width="2.5"/>
+       <g stroke="#0c0d16" stroke-width="4" stroke-linejoin="round" fill="url(#shell)">
+        <path data-key="Left" class="preview" d="M77 6Q22 4 15 63L11 103 58 116Q74 115 77 94Z"/>
+        <path data-key="Right" d="M81 6Q136 4 143 63L147 103 100 116Q84 115 81 94Z"/>
+       </g>
+       <path d="M14 103 58 115Q73 113 75 97M144 103 100 115Q85 113 83 97" stroke="url(#shine)"/>
+       <rect x="64" y="24" width="30" height="73" rx="15" fill="#090a13" stroke="#393d54"/>
+       <rect data-key="Wheel" x="70" y="32" width="18" height="46" rx="9" stroke="url(#rim)" stroke-width="2" fill="#272b39"/>
+       <path d="M73 40h12m-12 5h12m-12 5h12m-12 5h12m-12 5h12m-12 5h12m-12 5h12" stroke="#070915" stroke-width="3"/>
+       <path d="M75 127h8" stroke="var(--b)" stroke-width="3" stroke-linecap="round"/>
+       <image href="assets/mark.png" x="55" y="152" width="48" height="48"/>
+      </svg>
+     </div>
+    </div>
+    <div class="controls">
+     <label class="picker"><i></i><select id="theme" aria-label="Оформление / Style"></select><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></label>
+     <button id="auto"><svg><use href="#playIcon"/></svg><span>Автодемо</span></button>
+    </div>
+    <small id="hint" data-en="Click the demo, then press keys or mouse buttons">Нажми на демо и попробуй клавиши или кнопки мыши</small>
+   </div>
+  </div>
+ </section>
+ <section id="features" class="wrap block">
+  <div class="eyebrow" data-en="FEATURES">ВОЗМОЖНОСТИ</div>
+  <h2 data-en="Inside NEXORA">Внутри NEXORA</h2>
+  <div class="showcase">
+   <div id="gallery"></div>
+   <button class="shot" id="zoom" aria-label="Увеличить / Enlarge"><img id="screen" src="assets/home.png" alt="NEXORA"><svg><use href="#expand"/></svg></button>
+  </div>
+ </section>
+ <section id="styles"><div class="wrap block split">
+  <div><div class="eyebrow" data-en="STYLES">ОФОРМЛЕНИЯ</div>
+   <h2 data-en="Pick your style">Выбери свой стиль</h2>
+   <p data-en="Change the entire set or tune individual keys, mouse buttons and lighting in the app.">Меняй комплект целиком или настраивай отдельные клавиши, кнопки мыши и подсветку в приложении.</p>
+   <div id="swatches"></div>
+   <a href="#demo" class="textLink" data-en="Try this style in the demo →">Попробовать в демо →</a>
+  </div>
+  <div class="sample"><div id="stylePreview" aria-hidden="true"></div><strong id="styleName"></strong></div>
+ </div></section>
+ <section id="guide" class="wrap block split">
+  <div><div class="eyebrow" data-en="QUICK START">ИНСТРУКЦИЯ</div>
+   <h2 data-en="Quick start">Быстрый старт</h2>
+   <a class="textLink" id="guideLink" href="guide.html" data-en="Open the guide →">Открыть руководство →</a></div>
+  <ol>
+   <li><a href="#download" data-en="Download the ZIP archive.">Скачай архив.</a></li>
+   <li data-en="Extract it into a writable folder.">Распакуй его в удобную папку с правом записи.</li>
+   <li data-en="Run NEXORA.exe.">Запусти NEXORA.exe.</li>
+  </ol>
+ </section>
+ <section id="obs" class="wrap block split">
+  <img src="assets/obs.png" alt="NEXORA Stream Output" loading="lazy">
+  <div><div class="eyebrow">OBS STUDIO</div>
+   <h2 data-en="Your stream layout">Раскладка для эфира</h2>
+   <p data-en="Enable NEXORA Stream Output and add it as a Window Capture source. Leave the output window open. Use Chroma Key if transparency is unavailable. Test a recording before going live.">Включи NEXORA Stream Output и добавь его в OBS через «Захват окна». Оставь окно вывода открытым. Если прозрачность не работает, используй хромакей. Перед эфиром проверь запись.</p>
+   <a id="obsLink" href="guide.html#obs" class="textLink" data-en="Set up OBS Studio →">Настроить OBS Studio →</a>
+  </div>
+ </section>
+ <section class="wrap block split" id="why">
+  <div><div class="eyebrow" data-en="INDEPENDENT PROJECT">НЕЗАВИСИМЫЙ ПРОЕКТ</div>
+   <h2 data-en="Why NEXORA?">Почему NEXORA?</h2>
+   <p data-en="A free tool for players, streamers and creators. No ads, accounts, subscriptions or paid features.">Бесплатное приложение для игроков, стримеров и создателей контента. Без рекламы, регистрации, подписок и платных функций.</p></div>
+  <ul><li data-en="Offline keyboard and mouse visualization">Визуализация клавиатуры и мыши работает офлайн</li>
+   <li data-en="Custom styles and profiles for different games">Настраиваемое оформление и профили для разных игр</li>
+   <li data-en="Independent OBS Studio output">Независимый вывод для OBS Studio</li>
+   <li data-en="Eco mode and optional monitoring to reduce load">Режим «Эко» и отключаемый мониторинг для снижения нагрузки</li></ul>
+ </section>
+ <section id="updates" class="wrap block split">
+  <div><div class="eyebrow" data-en="UPDATES">ОБНОВЛЕНИЯ</div><h2>NEXORA <span id="version"></span></h2>
+   <p id="date"></p><p id="notes"></p>
+   <a id="previous" class="textLink" hidden data-en="Previous releases →">Предыдущие версии →</a></div>
+  <div id="download">
+   <strong>NEXORA-Portable-x64.zip</strong>
+   <p>Windows 10/11 x64 <span id="size"></span></p>
+   <a id="get" class="btn primary" hidden><svg><use href="#downloadIcon"/></svg><span data-en="Download for free">Скачать бесплатно</span></a>
+   <button id="copy" class="textLink" hidden data-en="Copy download link">Скопировать ссылку на скачивание</button>
+   <div id="pending" data-en="The first public release is in preparation. Downloads aren’t available yet.">Первый публичный релиз готовится к публикации. Скачивание пока недоступно.</div>
+   <small>SHA-256</small><code id="hash"></code>
+  </div>
+ </section>
+ <section class="wrap block" id="roadmap">
+  <div class="eyebrow">ROADMAP</div>
+  <h2 data-en="The future of NEXORA">Будущее NEXORA</h2>
+  <div id="plans"></div>
+ </section>
+ <section class="wrap block split" id="faq">
+  <div><div class="eyebrow">FAQ</div><h2 data-en="Frequently asked questions">Частые вопросы</h2>
+   <a class="textLink" href="history.html" data-en="Release history →">Что нового →</a></div>
+  <div id="questions"></div>
+ </section>
+ <section class="wrap block split" id="privacy">
+  <div><div class="eyebrow" data-en="PRIVACY">ДАННЫЕ</div><h2 data-en="Privacy and security">Конфиденциальность и безопасность</h2></div>
+  <div>
+   <p data-en="The overlay processes keyboard and mouse events on your PC. It does not keep a sequence of keystrokes. Viewers can see the keys shown during recording. Hide input before typing a password.">Оверлей обрабатывает события клавиатуры и мыши на компьютере. Последовательность нажатий не записывается. На записи зрители видят отображаемые клавиши. Скрой ввод перед набором пароля.</p>
+   <p data-en="Automatic update checks are off by default. Keep them off and skip manual checks to stay offline. Portable stores settings in Profiles.">Автопроверка обновлений по умолчанию выключена. Для работы офлайн оставь её выключенной и не запускай ручную проверку. Настройки Portable находятся в Profiles.</p>
+    <a class="textLink privacyLink" href="privacy.html" data-en="Data and deletion details →">Что сохраняется и как удалить данные →</a>
+  </div>
+ </section>
+ <section class="wrap block" id="community" hidden>
+  <div class="eyebrow">NEXORA COMMUNITY</div>
+  <h2 data-en="Our community">Наше сообщество</h2>
+  <div id="social"></div>
+  <div id="feedback" class="row"></div>
+ </section>
+ <section id="support" class="wrap" hidden>
+  <div class="fund split">
+   <div><div class="eyebrow"><svg><use href="#heart"/></svg> NEXORA</div>
+    <h2 data-en="A note from the creator">От автора</h2>
+    <a class="btn" id="donate" hidden rel="noopener noreferrer" target="_blank" title="Boosty"><img src="assets/boosty.svg" width="21" height="21" alt=""><span data-en="Support the project 💜">Поддержать проект 💜</span></a>
+   </div>
+   <div>
+    <p id="supportText"></p>
+    <div class="by"><b>sadok_84</b> <span data-en="Creator of NEXORA">Создатель NEXORA</span></div>
+   </div>
+  </div>
+ </section>
+</main>
+<footer><div class="wrap"><a class="brand" href="#home"><img src="assets/mark.png" alt="">NEXORA</a><span>by sadok_84</span>
+  <a class="privacyLink" href="privacy.html" data-en="Privacy">Конфиденциальность</a>
+  <a id="footerHelp" href="guide.html" data-en="Help">Помощь</a>
+  <a id="releasesList" hidden>GitHub Releases</a>
+  <a id="issuesList" hidden>GitHub Issues</a>
+ <a id="issues" hidden data-en="Report a bug">Сообщить об ошибке</a></div></footer>
+<a href="#home" id="top" hidden aria-label="Наверх / Back to top"><svg><use href="#nextIcon"/></svg></a>
+<dialog><button aria-label="Закрыть / Close">×</button><img alt=""></dialog>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Инструкция и OBS Studio · NEXORA</title>
+<meta name="description" content="Быстрый старт, профили, игровая раскладка, OBS Studio и восстановление NEXORA.">
+<link rel="icon" href="assets/logo.svg"><link rel="stylesheet" href="css/site.css">
+<style>main.wrap{max-width:860px}h2{font-size:clamp(28px,5vw,39px);margin-top:57px}main img{border:1px solid #ffffff20;border-radius:14px}b{color:#d7caff}p{color:#c3c6d9}article[lang=en]{display:none}html[lang=en] article[lang=en]{display:block}html[lang=en] article[lang=ru]{display:none}</style>
+</head>
+<body>
+<header><div class="wrap bar"><a class="brand" href="index.html"><img src="assets/mark.png" alt="">NEXORA</a><a href="#obs" class="textLink">OBS Studio ↓</a></div></header>
+<main class="wrap block">
+ <article lang="ru">
+  <div class="eyebrow">РУКОВОДСТВО</div>
+  <h2>Первые шаги</h2>
+  <p>Открой <a class="textLink" href="index.html#download">страницу загрузки</a>. После публикации скачай ZIP целиком. В проводнике нажми по нему правой кнопкой → «Извлечь все». Запусти NEXORA.exe из новой папки. Оставь рядом portable.flag и Profiles.</p>
+  <img src="assets/welcome.png" alt="Начало необязательного обучения">
+  <p>Выбери клавиатуру, мышь, цвета и угол экрана либо нажми «Пропустить». Чтобы повторить, открой «Помощь → Пройти обучение». На главной нажми W, затем кнопку мыши. Подсветка должна появиться в предпросмотре.</p>
+  <img loading="lazy" src="assets/home.png" alt="Главная и предпросмотр">
+  <h2>Настройка клавиш и мыши</h2>
+  <p>Список вверху меняет профиль. Сначала сделай копию через «Профили → Дублировать». В «Клавиатуре» выбери форму клавиш. В «Мыши» выбери корпус, включи нужные кнопки, колёсико и индикатор движения. Изменения сохраняются автоматически.</p>
+  <p>Нажми «Добавить клавишу» на главной, нажми саму клавишу и заверши ввод через Esc. В «Редакторе» перетащи элемент, выдели его и измени размер в свойствах. Delete удаляет, Ctrl+Z отменяет. Колесо меняет масштаб холста. За размер в игре отвечает масштаб оверлея.</p>
+  <img loading="lazy" src="assets/editor.png" alt="Редактор с библиотекой элементов">
+  <p>Открой «Оформление». Нажми на комплект, проверь вид и выбери «Применить». Для отдельных цветов и прозрачности есть соседняя вкладка. Звезда добавляет комплект в избранное.</p>
+  <h2>Во время игры</h2>
+  <p>При редактировании внешний HUD автоматически прячется. Сверни настройки. Нажми Ctrl+Alt+E для перемещения, перетащи группы и повтори сочетание. Ctrl+Alt+L фиксирует положение, Ctrl+Alt+K скрывает HUD, Ctrl+Alt+S открывает настройки. Быстрое меню — Ctrl+Alt+Q.</p>
+  <p>В «Киберспорте» выбери раскладку или тренировку. В Roblox выбери профиль RIVALS вручную. Ctrl+Alt+X управляет прицелом. Сверься с правилами игры и турнира. Если оверлей пропадает, попробуй безрамочный режим и проверь видимость, паузу и «Только для OBS».</p>
+  <p>«Мониторинг» добавляет показатели в профиль. Прочерк означает отсутствие данных. Для уменьшения нагрузки убери лишние виджеты или открой «Инструменты → Только ввод». Фактическая нагрузка зависит от конфигурации.</p>
+ </article>
+ <article lang="en">
+  <div class="eyebrow">USER GUIDE</div><h2>Getting started</h2>
+  <p>After publication, download NEXORA-Portable-x64.zip. Right-click → Extract All and open NEXORA.exe. Keep portable.flag and Profiles next to the executable. Follow the optional wizard or skip it.</p>
+  <img src="assets/home.png" alt="NEXORA live preview">
+  <p>Pick a profile, test W, and minimize settings. Ctrl+Alt+E lets you move the HUD; press it again to finish. Use Ctrl+Alt+K to toggle visibility, Ctrl+Alt+S to show settings and Ctrl+Alt+Q for the quick menu. Hide input with Ctrl+Alt+H before entering sensitive information.</p>
+  <p>Duplicate your profile before editing. Add keys on the home screen and drag them in the editor. Ctrl+Z undoes changes. Design includes colors and opacity. Check game rules before using a crosshair. Try borderless mode if the HUD is missing.</p>
+ </article>
+ <h2 id="obs">OBS Studio</h2>
+ <img src="assets/obs.png" alt="NEXORA Stream Output">
+ <article lang="ru">
+  <ol>
+   <li>Запусти NEXORA и открой «OBS Studio» слева.</li>
+   <li>Выбери режим и раскладку. Для отдельного оформления дублируй профиль и дай ему уникальное имя.</li>
+   <li>Включи NEXORA Stream Output. Окно можно перетаскивать за изображение. Оставь его открытым.</li>
+   <li>Запусти OBS Studio и выбери сцену.</li>
+   <li>В панели «Источники» нажми плюс.</li>
+   <li>Нажми «Захват окна» и создай источник.</li>
+   <li>В поле «Окно» выбери NEXORA Stream Output. Проверь заголовок, чтобы не показать настройки.</li>
+   <li>Для зелёного фона нажми ПКМ по источнику → «Фильтры» → плюс в фильтрах эффектов → «Хромакей». Подстрой удаление зелёного цвета. Если метод поддерживает прозрачность, попробуй прозрачный фон без фильтра.</li>
+   <li>В OBS измени размер рамки за угол и размести источник над игрой. В NEXORA включи «Только для OBS», чтобы убрать обычный игровой HUD.</li>
+   <li>Начни тестовую запись, нажми W и кнопки мыши, переключись в игру. Останови запись и проверь файл. Спрячь ввод через Ctrl+Alt+H перед вводом пароля.</li>
+  </ol>
+  <p>Если экран чёрный, в свойствах источника проверь «Способ захвата»: «Современный (WGC)» или «Устаревший (BitBlt)». Попробуй запуск на одной видеокарте. Если окно исчезло после смены фона, выбери его повторно. Для чёткой картинки увеличь размер вывода и уменьши в OBS. Остальные решения — в разделе «OBS Studio» приложения.</p>
+  <h2>Обновление и удаление</h2>
+  <p>«Настройки → Обновления» проверяет версию по запросу. Автопроверка при запуске включается отдельно. При ручном обновлении закрой приложение через трей и скопируй Profiles в новую распакованную версию. Исходную папку оставь до проверки. Если нужна копия, открой «Настройки → Резервная копия». Для возврата выбери «Восстановить копию».</p>
+  <p>Для удаления отключи автозапуск, закрой приложение через трей и удали папку Portable. Сохрани Profiles заранее, если хочешь оставить настройки. Обрати внимание на отдельные экспорты и резервные копии.</p>
+ </article>
+ <article lang="en">
+  <p>Choose an output profile in NEXORA’s OBS Studio section. Enable NEXORA Stream Output. In OBS, open Sources → + → Window Capture. Select NEXORA Stream Output. Leave the window open. Enable OBS only to hide the usual gaming overlay.</p>
+  <p>Use a Chroma Key effect filter for the green background. If the screen is black, switch the capture method and reselect the window. Resize the source, make a test recording and check playback.</p>
+  <h2>Updating and uninstalling</h2>
+  <p>Checks in Settings → Updates are optional. To update manually, exit via the tray, extract the new ZIP separately and copy Profiles to the new folder. To uninstall, disable startup, exit and delete the Portable folder.</p>
+ </article>
+ <section id="support" hidden>
+  <p id="supportText"></p>
+  <p><b>sadok_84</b></p>
+  <a id="donate" class="btn" style="width:fit-content;padding-inline:12px;font-size:14px" target="_blank" rel="noopener noreferrer" title="Boosty"><img src="assets/boosty.svg" style="border:0;border-radius:0" width="20" height="20" alt=""><span>Поддержать проект 💜</span></a>
+ </section>
+</main>
+<script src="js/config.js"></script>
+<script>
+if(new URLSearchParams(location.search).get('lang')==='en'){
+  document.documentElement.lang='en';
+  document.title='User guide and OBS Studio · NEXORA';
+  const brand=document.querySelector('.brand');
+  if(brand.getAttribute('href')!=='#')brand.href='index.html?lang=en';
+  document.querySelector('#donate span').textContent='Support the project 💜';
+}
+const cfg=window.NEXORA;
+if(cfg?.showSupport && /^https:\/\/boosty\.to\/[a-zA-Z0-9_][\w.-]*\/?$/.test(cfg.boosty)){
+  document.getElementById('supportText').textContent=document.documentElement.lang==='en'?cfg.supportTextEn:cfg.supportText;
+  document.getElementById('donate').href=cfg.boosty;
+  document.getElementById('support').hidden=false;
+}
+</script>
+</body></html>

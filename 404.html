@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>404 · NEXORA</title>
+<style>body{display:grid;place-items:center;min-height:100vh;background:radial-gradient(ellipse at 70% 30%,#27204b,#090a11 62%);color:white;margin:0;text-align:center;font:18px 'Segoe UI',sans-serif}b{font-size:clamp(72px,14vw,150px);background:linear-gradient(110deg,#ab73ff,#49d5ff);background-clip:text;color:transparent}a{display:inline-block;background:#7851ed;color:white;text-decoration:none;padding:14px 28px;border-radius:12px}</style>
+</head><body><main><b>404</b><h1>NEXORA</h1><p>Такой страницы нет.</p><a id="home" href="https://sadok84ru.github.io/NEXORA/">На главную →</a></main>
+<script>
+const language=new URLSearchParams(location.search).get('lang');
+if(language==='en'||(!language&&navigator.language.startsWith('en'))){
+  document.documentElement.lang='en';
+  document.querySelector('p').textContent='Page not found.';
+  const home=document.getElementById('home');
+  home.textContent='Back home →';home.href+='?lang=en';
+}
+</script></body></html>
